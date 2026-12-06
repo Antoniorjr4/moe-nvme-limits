@@ -1,0 +1,11 @@
+{
+ "nome": "baseline_denso",
+ "parametros": 5329984,
+ "bytes_em_disco": 10659968,
+ "tokens_de_treino": 1048576,
+ "test_bpc": 3.2073893388398678,
+ "treino_tok_por_s": 2417.507066771149,
+ "inferencia_tok_por_s": 7252.278781999984,
+ "ram_pico_mb": 1287.48046875,
+ "treino_segundos": 433.7426824569702
+}

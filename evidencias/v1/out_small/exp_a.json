@@ -1,0 +1,130 @@
+{
+ "nome": "A_esparso_backprop_STE",
+ "pesos_virtuais": 35717120,
+ "bytes_em_disco": 465523,
+ "tokens_de_treino": 21594112,
+ "test_bpc": 2.762758092823285,
+ "treino_tok_por_s": 5413.088149154722,
+ "inferencia_pytorch_tok_por_s": 16160.209090058304,
+ "ram_pico_treino_mb": 2301.4453125,
+ "treino_segundos": 3989.2407817840576,
+ "nucleo_inteiro_estatico_ok": true,
+ "nucleo_inteiro_logits_diferentes": 0,
+ "nucleo_inteiro_logits_comparados": 262144,
+ "codebooks": {
+  "key": {
+   "entropia_estatica_bits_min": 5.13387040265021,
+   "entropia_estatica_bits_media": 5.431550965526224,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 5.493087513302994,
+   "entropia_dinamica_bits_media": 5.6348391865743706,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.58367919921875
+  },
+  "val": {
+   "entropia_estatica_bits_min": 4.529249513746741,
+   "entropia_estatica_bits_media": 5.131740286289307,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 4.990832572417473,
+   "entropia_dinamica_bits_media": 5.180118741862865,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.581024169921875
+  },
+  "in": {
+   "entropia_estatica_bits_min": 5.13982646098873,
+   "entropia_estatica_bits_media": 5.252995459207562,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "out": {
+   "entropia_estatica_bits_min": 1.9797142904500398,
+   "entropia_estatica_bits_media": 2.6994993649400003,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "roteador": {
+   "especialistas_usados_frac": [
+    0.9530386740331491,
+    0.9972375690607734
+   ],
+   "entropia_uso_bits": [
+    8.457525902721084,
+    8.57731835232437
+   ],
+   "entropia_maxima_bits": 10.084808387804362,
+   "linhas_que_dispararam_frac": [
+    0.5739525782688766,
+    0.8869705340699816
+   ]
+  }
+ },
+ "treino_bpc_amostra": 2.931486408957119,
+ "curva_valid": [
+  [
+   1343488,
+   3.6366528664527635
+  ],
+  [
+   2686976,
+   3.3841722310054223
+  ],
+  [
+   4030464,
+   3.3619487188522554
+  ],
+  [
+   5373952,
+   3.178659391075942
+  ],
+  [
+   6717440,
+   3.0794766093623958
+  ],
+  [
+   8060928,
+   3.083690635762993
+  ],
+  [
+   9404416,
+   3.018804870760653
+  ],
+  [
+   10747904,
+   2.9928510334124407
+  ],
+  [
+   12091392,
+   3.018685858766256
+  ],
+  [
+   13434880,
+   2.9806600432060306
+  ],
+  [
+   14778368,
+   2.87663569189672
+  ],
+  [
+   16121856,
+   2.851192986986872
+  ],
+  [
+   17465344,
+   2.8066666141849965
+  ],
+  [
+   18808832,
+   2.872404789698507
+  ],
+  [
+   20152320,
+   2.7752925286165295
+  ],
+  [
+   21495808,
+   2.821203060788211
+  ]
+ ]
+}

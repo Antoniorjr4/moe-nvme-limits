@@ -1,0 +1,79 @@
+[    0.2s] Experimento A: pesos virtuais=35717120  passos=2636  tokens=21594112
+[    0.3s] latentes de treino alocados; RSS=715 MB
+[    3.0s] passo     0  bpc_treino 8.0240 (media 8.0240)  linhas_tocadas 75422  indices_trocados 0  4199 tok/s
+[   85.3s] passo    50  bpc_treino 4.3975 (media 6.6415)  linhas_tocadas 32754  indices_trocados 2891  4961 tok/s
+[  155.4s] passo   100  bpc_treino 3.7590 (media 4.0373)  linhas_tocadas 17739  indices_trocados 11198  5362 tok/s
+[  232.4s] passo   150  bpc_treino 3.6556 (media 3.7375)  linhas_tocadas 21378  indices_trocados 19622  5347 tok/s
+[  255.1s]    CURVA tokens   1343488  valid bpc 3.6367
+[  316.2s] passo   200  bpc_treino 3.6360 (media 3.7553)  linhas_tocadas 27068  indices_trocados 25719  5226 tok/s
+[  387.7s] passo   250  bpc_treino 3.7246 (media 3.6680)  linhas_tocadas 28460  indices_trocados 30706  5318 tok/s
+[  460.2s] passo   300  bpc_treino 3.5390 (media 3.5690)  linhas_tocadas 33978  indices_trocados 37329  5371 tok/s
+[  505.9s]    CURVA tokens   2686976  valid bpc 3.3842
+[  543.2s] passo   350  bpc_treino 3.4900 (media 3.5364)  linhas_tocadas 36530  indices_trocados 41705  5304 tok/s
+[  624.9s] passo   400  bpc_treino 3.5395 (media 3.4925)  linhas_tocadas 33724  indices_trocados 40856  5266 tok/s
+[  695.9s] passo   450  bpc_treino 3.3756 (media 3.4483)  linhas_tocadas 32656  indices_trocados 41179  5318 tok/s
+[  762.3s]    CURVA tokens   4030464  valid bpc 3.3619
+[  775.8s] passo   500  bpc_treino 3.4053 (media 3.4348)  linhas_tocadas 34888  indices_trocados 43434  5298 tok/s
+[  851.9s] passo   550  bpc_treino 3.4122 (media 3.4102)  linhas_tocadas 37752  indices_trocados 46320  5305 tok/s
+[  932.1s] passo   600  bpc_treino 3.3737 (media 3.3708)  linhas_tocadas 38789  indices_trocados 48002  5288 tok/s
+[ 1011.0s] passo   650  bpc_treino 3.3134 (media 3.3070)  linhas_tocadas 37532  indices_trocados 45965  5280 tok/s
+[ 1021.1s]    CURVA tokens   5373952  valid bpc 3.1787
+[ 1089.7s] passo   700  bpc_treino 3.2260 (media 3.2837)  linhas_tocadas 40537  indices_trocados 48755  5275 tok/s
+[ 1164.1s] passo   750  bpc_treino 3.2176 (media 3.2552)  linhas_tocadas 39449  indices_trocados 47172  5290 tok/s
+[ 1242.0s] passo   800  bpc_treino 3.1744 (media 3.2235)  linhas_tocadas 36951  indices_trocados 43661  5288 tok/s
+[ 1272.5s]    CURVA tokens   6717440  valid bpc 3.0795
+[ 1320.7s] passo   850  bpc_treino 3.1827 (media 3.2185)  linhas_tocadas 41964  indices_trocados 48702  5283 tok/s
+[ 1403.5s] passo   900  bpc_treino 3.1490 (media 3.2105)  linhas_tocadas 41611  indices_trocados 47409  5263 tok/s
+[ 1482.1s] passo   950  bpc_treino 3.1881 (media 3.1840)  linhas_tocadas 41206  indices_trocados 44856  5260 tok/s
+[ 1537.1s]    CURVA tokens   8060928  valid bpc 3.0837
+[ 1566.2s] passo  1000  bpc_treino 3.1425 (media 3.1564)  linhas_tocadas 39428  indices_trocados 41652  5239 tok/s
+[ 1644.5s] passo  1050  bpc_treino 3.2178 (media 3.1746)  linhas_tocadas 40997  indices_trocados 43006  5239 tok/s
+[ 1729.3s] passo  1100  bpc_treino 3.1873 (media 3.1579)  linhas_tocadas 44754  indices_trocados 45569  5219 tok/s
+[ 1800.4s]    CURVA tokens   9404416  valid bpc 3.0188
+[ 1804.8s] passo  1150  bpc_treino 3.1580 (media 3.1416)  linhas_tocadas 39013  indices_trocados 38747  5227 tok/s
+[ 1880.6s] passo  1200  bpc_treino 3.2431 (media 3.1561)  linhas_tocadas 45790  indices_trocados 43796  5235 tok/s
+[ 1961.1s] passo  1250  bpc_treino 3.1431 (media 3.1322)  linhas_tocadas 44685  indices_trocados 40632  5229 tok/s
+[ 2036.7s] passo  1300  bpc_treino 3.2229 (media 3.1122)  linhas_tocadas 44377  indices_trocados 38694  5236 tok/s
+[ 2054.7s]    CURVA tokens  10747904  valid bpc 2.9929
+[ 2110.4s] passo  1350  bpc_treino 3.1677 (media 3.1140)  linhas_tocadas 45297  indices_trocados 38431  5247 tok/s
+[ 2179.0s] passo  1400  bpc_treino 3.1671 (media 3.1601)  linhas_tocadas 45479  indices_trocados 35725  5270 tok/s
+[ 2250.6s] passo  1450  bpc_treino 3.1166 (media 3.1525)  linhas_tocadas 43429  indices_trocados 32988  5284 tok/s
+[ 2285.0s]    CURVA tokens  12091392  valid bpc 3.0187
+[ 2318.8s] passo  1500  bpc_treino 3.1201 (media 3.1318)  linhas_tocadas 42995  indices_trocados 30924  5305 tok/s
+[ 2387.3s] passo  1550  bpc_treino 3.0244 (media 3.0827)  linhas_tocadas 42065  indices_trocados 28728  5325 tok/s
+[ 2459.9s] passo  1600  bpc_treino 3.1043 (media 3.0646)  linhas_tocadas 42783  indices_trocados 27561  5334 tok/s
+[ 2515.8s]    CURVA tokens  13434880  valid bpc 2.9807
+[ 2530.6s] passo  1650  bpc_treino 3.0758 (media 3.0515)  linhas_tocadas 44206  indices_trocados 27145  5347 tok/s
+[ 2598.9s] passo  1700  bpc_treino 3.0328 (media 3.0284)  linhas_tocadas 39196  indices_trocados 22687  5364 tok/s
+[ 2674.1s] passo  1750  bpc_treino 3.0566 (media 3.0187)  linhas_tocadas 40083  indices_trocados 22067  5366 tok/s
+[ 2746.8s] passo  1800  bpc_treino 3.0318 (media 3.0134)  linhas_tocadas 42148  indices_trocados 21560  5373 tok/s
+[ 2752.6s]    CURVA tokens  14778368  valid bpc 2.8766
+[ 2824.4s] passo  1850  bpc_treino 2.9462 (media 2.9881)  linhas_tocadas 38195  indices_trocados 17959  5371 tok/s
+[ 2897.8s] passo  1900  bpc_treino 3.0361 (media 2.9838)  linhas_tocadas 41994  indices_trocados 18803  5376 tok/s
+[ 2966.6s] passo  1950  bpc_treino 3.0074 (media 2.9719)  linhas_tocadas 39982  indices_trocados 16246  5390 tok/s
+[ 2994.5s]    CURVA tokens  16121856  valid bpc 2.8512
+[ 3040.9s] passo  2000  bpc_treino 2.9671 (media 2.9776)  linhas_tocadas 40523  indices_trocados 15112  5393 tok/s
+[ 3112.8s] passo  2050  bpc_treino 2.8747 (media 2.9500)  linhas_tocadas 40040  indices_trocados 14063  5400 tok/s
+[ 3184.7s] passo  2100  bpc_treino 2.9123 (media 2.9423)  linhas_tocadas 40056  indices_trocados 12853  5406 tok/s
+[ 3236.1s]    CURVA tokens  17465344  valid bpc 2.8067
+[ 3264.7s] passo  2150  bpc_treino 2.9954 (media 2.9398)  linhas_tocadas 40198  indices_trocados 11882  5399 tok/s
+[ 3338.8s] passo  2200  bpc_treino 2.9529 (media 2.9561)  linhas_tocadas 40220  indices_trocados 11253  5402 tok/s
+[ 3408.4s] passo  2250  bpc_treino 2.9167 (media 2.9355)  linhas_tocadas 40257  indices_trocados 9690  5412 tok/s
+[ 3476.9s]    CURVA tokens  18808832  valid bpc 2.8724
+[ 3483.4s] passo  2300  bpc_treino 2.9168 (media 2.9496)  linhas_tocadas 40576  indices_trocados 9300  5413 tok/s
+[ 3556.9s] passo  2350  bpc_treino 3.0125 (media 2.9440)  linhas_tocadas 40396  indices_trocados 8178  5416 tok/s
+[ 3625.5s] passo  2400  bpc_treino 3.0065 (media 2.9399)  linhas_tocadas 43536  indices_trocados 8067  5427 tok/s
+[ 3700.2s] passo  2450  bpc_treino 2.9422 (media 2.9364)  linhas_tocadas 42874  indices_trocados 7468  5428 tok/s
+[ 3716.1s]    CURVA tokens  20152320  valid bpc 2.7753
+[ 3775.7s] passo  2500  bpc_treino 2.9416 (media 2.9257)  linhas_tocadas 40054  indices_trocados 6535  5428 tok/s
+[ 3856.2s] passo  2550  bpc_treino 2.8988 (media 2.9142)  linhas_tocadas 43658  indices_trocados 7010  5421 tok/s
+[ 3932.9s] passo  2600  bpc_treino 2.8729 (media 2.9054)  linhas_tocadas 44332  indices_trocados 6928  5419 tok/s
+[ 3970.9s]    CURVA tokens  21495808  valid bpc 2.8212
+[ 3990.3s] passo  2635  bpc_treino 2.9133 (media 2.9077)  linhas_tocadas 40708  indices_trocados 6487  5413 tok/s
+[ 3990.6s] nucleo inteiro: verificacao estatica OK; logits diferentes 0 de 262144 (max |dif| 0)
+[ 4072.1s] RESULTADO {'nome': 'A_esparso_backprop_STE', 'pesos_virtuais': 35717120, 'bytes_em_disco': 465523, 'tokens_de_treino': 21594112, 'test_bpc': 2.762758092823285, 'treino_tok_por_s': 5413.088149154722, 'inferencia_pytorch_tok_por_s': 16160.209090058304, 'ram_pico_treino_mb': 2301.4453125, 'treino_segundos': 3989.2407817840576, 'nucleo_inteiro_estatico_ok': True, 'nucleo_inteiro_logits_diferentes': 0, 'nucleo_inteiro_logits_comparados': 262144, 'treino_bpc_amostra': 2.931486408957119, 'curva_valid': [[1343488, 3.6366528664527635], [2686976, 3.3841722310054223], [4030464, 3.3619487188522554], [5373952, 3.178659391075942], [6717440, 3.0794766093623958], [8060928, 3.083690635762993], [9404416, 3.018804870760653], [10747904, 2.9928510334124407], [12091392, 3.018685858766256], [13434880, 2.9806600432060306], [14778368, 2.87663569189672], [16121856, 2.851192986986872], [17465344, 2.8066666141849965], [18808832, 2.872404789698507], [20152320, 2.7752925286165295], [21495808, 2.821203060788211]]}
+[ 4072.1s]   codebooks/key {'entropia_estatica_bits_min': 5.13387040265021, 'entropia_estatica_bits_media': 5.431550965526224, 'utilizacao_estatica_min': 1.0, 'entropia_dinamica_bits_min': 5.493087513302994, 'entropia_dinamica_bits_media': 5.6348391865743706, 'utilizacao_dinamica_min': 1.0, 'utilizacao_dinamica_media': 1.0, 'palavras_distintas_frac_min': 1.0, 'trits_nao_nulos_media': 0.58367919921875}
+[ 4072.1s]   codebooks/val {'entropia_estatica_bits_min': 4.529249513746741, 'entropia_estatica_bits_media': 5.131740286289307, 'utilizacao_estatica_min': 1.0, 'entropia_dinamica_bits_min': 4.990832572417473, 'entropia_dinamica_bits_media': 5.180118741862865, 'utilizacao_dinamica_min': 1.0, 'utilizacao_dinamica_media': 1.0, 'palavras_distintas_frac_min': 1.0, 'trits_nao_nulos_media': 0.581024169921875}
+[ 4072.1s]   codebooks/in {'entropia_estatica_bits_min': 5.13982646098873, 'entropia_estatica_bits_media': 5.252995459207562, 'palavras_distintas_frac_min': 1.0}
+[ 4072.1s]   codebooks/out {'entropia_estatica_bits_min': 1.9797142904500398, 'entropia_estatica_bits_media': 2.6994993649400003, 'palavras_distintas_frac_min': 1.0}
+[ 4072.1s]   codebooks/roteador {'especialistas_usados_frac': [0.9530386740331491, 0.9972375690607734], 'entropia_uso_bits': [8.457525902721084, 8.57731835232437], 'entropia_maxima_bits': 10.084808387804362, 'linhas_que_dispararam_frac': [0.5739525782688766, 0.8869705340699816]}

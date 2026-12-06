@@ -1,0 +1,16 @@
+{
+ "tokens_em_fluxo": 131072,
+ "bpc_fluxo_mih": 3.195259028139472,
+ "bpc_fluxo_forca_bruta": 3.195565096667881,
+ "mih_recall_at_4": 0.9586894804322609,
+ "mih_consultas": 131072,
+ "mih_vizinhos_exatos_comparados": 524128,
+ "mih_candidatos_medios_por_consulta": 412.14359283447266,
+ "tabela_slots": 4096,
+ "tabela_ocupados_no_fim": 4096,
+ "despejos": 4096,
+ "passos_por_s_numpy_2_fluxos": 422.51181510611843,
+ "ram_pico_mb_processo_nucleo": 175.15234375,
+ "ram_mb_apos_carregar_modelo": 173.203125,
+ "especialistas_ativos_por_passo_frac": 0.002352941176470588
+}

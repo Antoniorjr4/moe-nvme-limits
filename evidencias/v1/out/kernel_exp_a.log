@@ -1,0 +1,9 @@
+[   40.4s] t= 16384  bpc mih 3.1021  exato 3.1010  recall@4 0.8367  tabela 1024  despejos 0
+[   79.3s] t= 32768  bpc mih 3.1122  exato 3.1113  recall@4 0.8972  tabela 2048  despejos 0
+[  116.1s] t= 49152  bpc mih 3.1510  exato 3.1505  recall@4 0.9203  tabela 3072  despejos 0
+[  155.1s] t= 65536  bpc mih 3.1773  exato 3.1768  recall@4 0.9348  tabela 4096  despejos 0
+[  191.7s] t= 81920  bpc mih 3.1779  exato 3.1782  recall@4 0.9443  tabela 4096  despejos 1024
+[  230.4s] t= 98304  bpc mih 3.1939  exato 3.1938  recall@4 0.9506  tabela 4096  despejos 2048
+[  270.2s] t=114688  bpc mih 3.1944  exato 3.1944  recall@4 0.9552  tabela 4096  despejos 3072
+[  310.6s] t=131072  bpc mih 3.1953  exato 3.1956  recall@4 0.9587  tabela 4096  despejos 4096
+[  310.6s] RESULTADO {'tokens_em_fluxo': 131072, 'bpc_fluxo_mih': 3.195259028139472, 'bpc_fluxo_forca_bruta': 3.195565096667881, 'mih_recall_at_4': 0.9586894804322609, 'mih_consultas': 131072, 'mih_vizinhos_exatos_comparados': 524128, 'mih_candidatos_medios_por_consulta': 412.14359283447266, 'tabela_slots': 4096, 'tabela_ocupados_no_fim': 4096, 'despejos': 4096, 'passos_por_s_numpy_2_fluxos': 422.51181510611843, 'ram_pico_mb_processo_nucleo': 175.15234375, 'ram_mb_apos_carregar_modelo': 173.203125, 'especialistas_ativos_por_passo_frac': 0.002352941176470588}

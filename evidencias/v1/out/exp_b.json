@@ -1,0 +1,249 @@
+{
+ "nome": "B_esparso_vigilia_sono",
+ "pesos_virtuais": 891551744,
+ "bytes_em_disco": 10649842,
+ "tokens_de_treino": 1048576,
+ "test_bpc": 4.586926072054178,
+ "treino_tok_por_s": 276.994190706047,
+ "inferencia_pytorch_tok_por_s": 1546.378133591137,
+ "ram_pico_treino_mb": 2676.703125,
+ "treino_segundos": 3785.5523154735565,
+ "nucleo_inteiro_estatico_ok": true,
+ "nucleo_inteiro_logits_diferentes": 0,
+ "nucleo_inteiro_logits_comparados": 262144,
+ "codebooks": {
+  "key": {
+   "entropia_estatica_bits_min": 5.965592270449392,
+   "entropia_estatica_bits_media": 5.990221415136517,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 1.743155575374682,
+   "entropia_dinamica_bits_media": 3.9223313964229893,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.5752105712890625
+  },
+  "val": {
+   "entropia_estatica_bits_min": 5.606736854400584,
+   "entropia_estatica_bits_media": 5.941353905578828,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 4.874738012288399,
+   "entropia_dinamica_bits_media": 5.5508007883640476,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.5774078369140625
+  },
+  "in": {
+   "entropia_estatica_bits_min": 5.748841754242313,
+   "entropia_estatica_bits_media": 5.80663320894657,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "out": {
+   "entropia_estatica_bits_min": 4.716550227388159,
+   "entropia_estatica_bits_media": 5.239779074261429,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "roteador": {
+   "especialistas_usados_frac": [
+    0.9985294117647059,
+    0.9476470588235294,
+    0.9779411764705882,
+    0.9629411764705882
+   ],
+   "entropia_uso_bits": [
+    9.49127611128832,
+    7.779545534879508,
+    8.516132517998244,
+    7.785740107988285
+   ],
+   "entropia_maxima_bits": 11.731319031025064,
+   "linhas_que_dispararam_frac": [
+    0.5712775735294118,
+    0.40776654411764707,
+    0.5735661764705883,
+    0.43112132352941174
+   ]
+  }
+ },
+ "sono": {
+  "sonos": 16,
+  "trocas_propostas": 5564646,
+  "trocas_aceitas": 864853,
+  "trocas_rejeitadas": 4699793,
+  "grupos_aceitos": 112,
+  "grupos_rejeitados": 1382,
+  "aloc_aceitas": 442,
+  "aloc_rejeitadas": 1734,
+  "vies_aceitos": 1,
+  "vies_rejeitados": 15,
+  "taxa_aceitacao": 0.15541923062131896,
+  "esquecimento_max_ancora_decisao_bpc": 0.003018983453245743,
+  "esquecimento_max_ancora_retida_bpc": 0.006958762019210963,
+  "ancora_retida_final_menos_melhor_bpc": 0.0069587620192113064
+ },
+ "historico_sono": [
+  {
+   "lote": 32,
+   "propostas": 323335,
+   "aceitas": 276265,
+   "rejeitadas": 47070,
+   "replay_antes_bpc": 8.442912446194502,
+   "replay_depois_bpc": 5.417533302128472,
+   "ancora_decisao_bpc": 5.373882041547681,
+   "ancora_retida_bpc": 5.469857746068076
+  },
+  {
+   "lote": 64,
+   "propostas": 733330,
+   "aceitas": 92984,
+   "rejeitadas": 640346,
+   "replay_antes_bpc": 5.4660434165614395,
+   "replay_depois_bpc": 5.212723290799574,
+   "ancora_decisao_bpc": 5.154454880756651,
+   "ancora_retida_bpc": 5.249529543600225
+  },
+  {
+   "lote": 96,
+   "propostas": 465454,
+   "aceitas": 132564,
+   "rejeitadas": 332890,
+   "replay_antes_bpc": 5.189054350457231,
+   "replay_depois_bpc": 4.856593312213129,
+   "ancora_decisao_bpc": 4.928005668330893,
+   "ancora_retida_bpc": 5.030873651291465
+  },
+  {
+   "lote": 128,
+   "propostas": 386510,
+   "aceitas": 78688,
+   "rejeitadas": 307822,
+   "replay_antes_bpc": 5.049981955698228,
+   "replay_depois_bpc": 4.89008486967685,
+   "ancora_decisao_bpc": 4.815864380835799,
+   "ancora_retida_bpc": 4.88811340798106
+  },
+  {
+   "lote": 160,
+   "propostas": 370265,
+   "aceitas": 18889,
+   "rejeitadas": 351376,
+   "replay_antes_bpc": 4.8173950264284775,
+   "replay_depois_bpc": 4.772471438196603,
+   "ancora_decisao_bpc": 4.790375176116723,
+   "ancora_retida_bpc": 4.873686520468683
+  },
+  {
+   "lote": 192,
+   "propostas": 358550,
+   "aceitas": 23656,
+   "rejeitadas": 334894,
+   "replay_antes_bpc": 4.761479339049358,
+   "replay_depois_bpc": 4.7201759856181456,
+   "ancora_decisao_bpc": 4.7910799610199595,
+   "ancora_retida_bpc": 4.848552091389387
+  },
+  {
+   "lote": 224,
+   "propostas": 345896,
+   "aceitas": 37820,
+   "rejeitadas": 308076,
+   "replay_antes_bpc": 4.762130809330826,
+   "replay_depois_bpc": 4.727548193930031,
+   "ancora_decisao_bpc": 4.750870417248235,
+   "ancora_retida_bpc": 4.838118198788942
+  },
+  {
+   "lote": 256,
+   "propostas": 318707,
+   "aceitas": 8679,
+   "rejeitadas": 310028,
+   "replay_antes_bpc": 4.870510492286249,
+   "replay_depois_bpc": 4.8498570957441345,
+   "ancora_decisao_bpc": 4.748879202116545,
+   "ancora_retida_bpc": 4.835137198932587
+  },
+  {
+   "lote": 288,
+   "propostas": 319212,
+   "aceitas": 37319,
+   "rejeitadas": 281893,
+   "replay_antes_bpc": 4.9834480594548385,
+   "replay_depois_bpc": 4.911917379273281,
+   "ancora_decisao_bpc": 4.7324204624289745,
+   "ancora_retida_bpc": 4.813407878926674
+  },
+  {
+   "lote": 320,
+   "propostas": 306796,
+   "aceitas": 79035,
+   "rejeitadas": 227761,
+   "replay_antes_bpc": 4.779634859570341,
+   "replay_depois_bpc": 4.641529351274489,
+   "ancora_decisao_bpc": 4.675032603558469,
+   "ancora_retida_bpc": 4.727724549854016
+  },
+  {
+   "lote": 352,
+   "propostas": 284492,
+   "aceitas": 19402,
+   "rejeitadas": 265090,
+   "replay_antes_bpc": 4.592846566260055,
+   "replay_depois_bpc": 4.569810866038188,
+   "ancora_decisao_bpc": 4.659561732217454,
+   "ancora_retida_bpc": 4.727665142132618
+  },
+  {
+   "lote": 384,
+   "propostas": 285265,
+   "aceitas": 22220,
+   "rejeitadas": 263045,
+   "replay_antes_bpc": 4.750435301141552,
+   "replay_depois_bpc": 4.733097730108072,
+   "ancora_decisao_bpc": 4.658866234377364,
+   "ancora_retida_bpc": 4.7270065959935135
+  },
+  {
+   "lote": 416,
+   "propostas": 280899,
+   "aceitas": 10707,
+   "rejeitadas": 270192,
+   "replay_antes_bpc": 4.711629823731471,
+   "replay_depois_bpc": 4.68236009638113,
+   "ancora_decisao_bpc": 4.658316233859906,
+   "ancora_retida_bpc": 4.730104150949253
+  },
+  {
+   "lote": 448,
+   "propostas": 266129,
+   "aceitas": 10649,
+   "rejeitadas": 255480,
+   "replay_antes_bpc": 4.684563882069286,
+   "replay_depois_bpc": 4.672657523150053,
+   "ancora_decisao_bpc": 4.634452609156786,
+   "ancora_retida_bpc": 4.727220640686988
+  },
+  {
+   "lote": 480,
+   "propostas": 264768,
+   "aceitas": 7106,
+   "rejeitadas": 257662,
+   "replay_antes_bpc": 4.647607906086583,
+   "replay_depois_bpc": 4.633791163881567,
+   "ancora_decisao_bpc": 4.637471592610031,
+   "ancora_retida_bpc": 4.727566276677321
+  },
+  {
+   "lote": 512,
+   "propostas": 255038,
+   "aceitas": 8870,
+   "rejeitadas": 246168,
+   "replay_antes_bpc": 4.6192018756088755,
+   "replay_depois_bpc": 4.6173255448879615,
+   "ancora_decisao_bpc": 4.631428810189315,
+   "ancora_retida_bpc": 4.733965358012725
+  }
+ ],
+ "passes_forward_tokens_total": 5967872,
+ "gradientes_calculados": false
+}

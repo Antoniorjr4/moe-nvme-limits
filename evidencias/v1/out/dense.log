@@ -1,0 +1,10 @@
+[    0.1s] baseline denso: d=268 L=6 heads=4  parametros=5329984  passos=512
+[    2.1s] passo     0  perda_treino_bpc 8.0592
+[   83.1s] passo   100  perda_treino_bpc 3.5537
+[  165.8s] passo   200  perda_treino_bpc 3.5140
+[  250.0s] passo   300  perda_treino_bpc 3.4740
+[  333.2s] passo   400  perda_treino_bpc 3.4201
+[  424.6s]    valid(64 janelas) bpc 3.3062
+[  425.6s] passo   500  perda_treino_bpc 3.2560
+[  435.0s] passo   511  perda_treino_bpc 3.4281
+[  608.3s] RESULTADO {'nome': 'baseline_denso', 'parametros': 5329984, 'bytes_em_disco': 10659968, 'tokens_de_treino': 1048576, 'test_bpc': 3.2073893388398678, 'treino_tok_por_s': 2417.507066771149, 'inferencia_tok_por_s': 7252.278781999984, 'ram_pico_mb': 1287.48046875, 'treino_segundos': 433.7426824569702}

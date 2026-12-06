@@ -1,0 +1,46 @@
+[    0.1s] baseline denso: d=64 L=4 heads=4  parametros=232832  passos=2636
+[    1.3s] passo     0  perda_treino_bpc 8.0100
+[   39.5s] passo   100  perda_treino_bpc 3.8596
+[   64.1s]    CURVA tokens   1343488  valid bpc 3.4677
+[   79.0s] passo   200  perda_treino_bpc 3.4504
+[  116.7s] passo   300  perda_treino_bpc 3.3691
+[  127.5s]    CURVA tokens   2686976  valid bpc 3.2910
+[  157.1s] passo   400  perda_treino_bpc 3.4078
+[  192.8s]    CURVA tokens   4030464  valid bpc 3.1632
+[  196.3s] passo   500  perda_treino_bpc 3.2329
+[  233.4s] passo   600  perda_treino_bpc 3.2133
+[  254.7s]    CURVA tokens   5373952  valid bpc 2.9732
+[  272.2s] passo   700  perda_treino_bpc 3.0333
+[  310.3s] passo   800  perda_treino_bpc 2.9354
+[  318.3s]    CURVA tokens   6717440  valid bpc 2.7978
+[  348.4s] passo   900  perda_treino_bpc 2.7946
+[  378.1s]    CURVA tokens   8060928  valid bpc 2.6817
+[  385.5s] passo  1000  perda_treino_bpc 2.7583
+[  425.1s] passo  1100  perda_treino_bpc 2.6775
+[  444.9s]    CURVA tokens   9404416  valid bpc 2.5593
+[  465.6s] passo  1200  perda_treino_bpc 2.7081
+[  502.2s] passo  1300  perda_treino_bpc 2.6856
+[  506.3s]    CURVA tokens  10747904  valid bpc 2.4988
+[  536.9s] passo  1400  perda_treino_bpc 2.5681
+[  566.2s]    CURVA tokens  12091392  valid bpc 2.4104
+[  575.6s] passo  1500  perda_treino_bpc 2.5107
+[  613.7s] passo  1600  perda_treino_bpc 2.5130
+[  628.5s]    CURVA tokens  13434880  valid bpc 2.3586
+[  652.7s] passo  1700  perda_treino_bpc 2.4640
+[  691.8s] passo  1800  perda_treino_bpc 2.4446
+[  693.2s]    CURVA tokens  14778368  valid bpc 2.3090
+[  734.2s] passo  1900  perda_treino_bpc 2.3915
+[  760.5s]    CURVA tokens  16121856  valid bpc 2.2540
+[  774.1s] passo  2000  perda_treino_bpc 2.3497
+[  813.7s] passo  2100  perda_treino_bpc 2.2991
+[  826.0s]    CURVA tokens  17465344  valid bpc 2.2331
+[  853.9s] passo  2200  perda_treino_bpc 2.3289
+[  892.6s]    CURVA tokens  18808832  valid bpc 2.2119
+[  894.6s] passo  2300  perda_treino_bpc 2.2994
+[  933.3s] passo  2400  perda_treino_bpc 2.3156
+[  957.1s]    CURVA tokens  20152320  valid bpc 2.1905
+[  973.5s] passo  2500  perda_treino_bpc 2.3330
+[ 1009.5s] passo  2600  perda_treino_bpc 2.2802
+[ 1018.5s]    CURVA tokens  21495808  valid bpc 2.1861
+[ 1022.9s] passo  2635  perda_treino_bpc 2.2640
+[ 1041.2s] RESULTADO {'nome': 'baseline_denso', 'parametros': 232832, 'bytes_em_disco': 465664, 'tokens_de_treino': 21594112, 'test_bpc': 2.166799715427516, 'treino_tok_por_s': 21130.104575314304, 'inferencia_tok_por_s': 72212.78844493408, 'ram_pico_mb': 914.875, 'treino_segundos': 1021.9595422744751, 'curva_valid': [[1343488, 3.4677324526798925], [2686976, 3.2910171832306414], [4030464, 3.163163216787419], [5373952, 2.9731923845229167], [6717440, 2.7977944161879487], [8060928, 2.68167456803912], [9404416, 2.5593374610702746], [10747904, 2.4987675791935056], [12091392, 2.4104326461787937], [13434880, 2.3586192609707046], [14778368, 2.309013187095114], [16121856, 2.2540393627034443], [17465344, 2.2330680562312097], [18808832, 2.2118512445248686], [20152320, 2.190492031183613], [21495808, 2.186094434801051]], 'treino_bpc_amostra': 2.3077625722537025}

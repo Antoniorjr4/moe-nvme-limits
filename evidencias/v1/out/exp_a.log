@@ -1,0 +1,23 @@
+[    0.1s] Experimento A: pesos virtuais=891551744  passos=512  tokens=1048576
+[    7.1s] latentes de treino alocados; RSS=2524 MB
+[   13.6s] passo     0  bpc_treino 8.4455 (media 8.4455)  linhas_tocadas 225268  indices_trocados 0  357 tok/s
+[  296.9s] passo    50  bpc_treino 4.2391 (media 4.9241)  linhas_tocadas 206434  indices_trocados 59545  361 tok/s
+[  593.6s] passo   100  bpc_treino 3.8678 (media 4.0518)  linhas_tocadas 204988  indices_trocados 155719  353 tok/s
+[  887.6s] passo   150  bpc_treino 3.7707 (media 3.8018)  linhas_tocadas 183393  indices_trocados 196515  352 tok/s
+[ 1172.5s] passo   200  bpc_treino 3.6812 (media 3.7213)  linhas_tocadas 185477  indices_trocados 208705  353 tok/s
+[ 1459.8s]    valid(32 janelas) bpc 3.5322
+[ 1465.2s] passo   250  bpc_treino 3.6500 (media 3.6213)  linhas_tocadas 184763  indices_trocados 185133  353 tok/s
+[ 1740.8s] passo   300  bpc_treino 3.3939 (media 3.4834)  linhas_tocadas 165802  indices_trocados 132561  356 tok/s
+[ 2012.3s] passo   350  bpc_treino 3.2719 (media 3.3808)  linhas_tocadas 163193  indices_trocados 89801  359 tok/s
+[ 2276.7s] passo   400  bpc_treino 3.2630 (media 3.3133)  linhas_tocadas 157803  indices_trocados 56218  362 tok/s
+[ 2543.0s] passo   450  bpc_treino 3.3204 (media 3.2653)  linhas_tocadas 157033  indices_trocados 30342  364 tok/s
+[ 2820.7s]    valid(32 janelas) bpc 3.1152
+[ 2826.8s] passo   500  bpc_treino 3.0562 (media 3.2138)  linhas_tocadas 154971  indices_trocados 18302  364 tok/s
+[ 2888.0s] passo   511  bpc_treino 3.2089 (media 3.2157)  linhas_tocadas 157918  indices_trocados 17724  364 tok/s
+[ 2891.1s] nucleo inteiro: verificacao estatica OK; logits diferentes 0 de 262144 (max |dif| 0)
+[ 3690.3s] RESULTADO {'nome': 'A_esparso_backprop_STE', 'pesos_virtuais': 891551744, 'bytes_em_disco': 10649842, 'tokens_de_treino': 1048576, 'test_bpc': 3.1278950285013223, 'treino_tok_por_s': 364.07512774452977, 'inferencia_pytorch_tok_por_s': 1572.5273533602629, 'ram_pico_treino_mb': 3877.48828125, 'treino_segundos': 2880.1088569164276, 'nucleo_inteiro_estatico_ok': True, 'nucleo_inteiro_logits_diferentes': 0, 'nucleo_inteiro_logits_comparados': 262144}
+[ 3690.3s]   codebooks/key {'entropia_estatica_bits_min': 5.878639686297855, 'entropia_estatica_bits_media': 5.937433075645821, 'utilizacao_estatica_min': 1.0, 'entropia_dinamica_bits_min': 5.694882461201915, 'entropia_dinamica_bits_media': 5.810508065674253, 'utilizacao_dinamica_min': 1.0, 'utilizacao_dinamica_media': 1.0, 'palavras_distintas_frac_min': 1.0, 'trits_nao_nulos_media': 0.5741195678710938}
+[ 3690.3s]   codebooks/val {'entropia_estatica_bits_min': 5.904650706381449, 'entropia_estatica_bits_media': 5.961201837491965, 'utilizacao_estatica_min': 1.0, 'entropia_dinamica_bits_min': 4.839519055671693, 'entropia_dinamica_bits_media': 5.592835983074515, 'utilizacao_dinamica_min': 1.0, 'utilizacao_dinamica_media': 1.0, 'palavras_distintas_frac_min': 1.0, 'trits_nao_nulos_media': 0.5770187377929688}
+[ 3690.3s]   codebooks/in {'entropia_estatica_bits_min': 5.405318118721134, 'entropia_estatica_bits_media': 5.573551684689356, 'palavras_distintas_frac_min': 1.0}
+[ 3690.3s]   codebooks/out {'entropia_estatica_bits_min': 0.8531948156407421, 'entropia_estatica_bits_media': 1.327989076752318, 'palavras_distintas_frac_min': 1.0}
+[ 3690.3s]   codebooks/roteador {'especialistas_usados_frac': [0.9914705882352941, 0.9829411764705882, 0.9982352941176471, 0.9952941176470588], 'entropia_uso_bits': [9.980178282368716, 9.31978534466693, 10.221217081318159, 10.005293804063758], 'entropia_maxima_bits': 11.731319031025064, 'linhas_que_dispararam_frac': [0.5782261029411765, 0.6424126838235295, 0.8446783088235295, 0.7833547794117647]}

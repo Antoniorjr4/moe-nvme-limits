@@ -1,0 +1,69 @@
+{
+ "nome": "A_esparso_backprop_STE",
+ "pesos_virtuais": 891551744,
+ "bytes_em_disco": 10649842,
+ "tokens_de_treino": 1048576,
+ "test_bpc": 3.1278950285013223,
+ "treino_tok_por_s": 364.07512774452977,
+ "inferencia_pytorch_tok_por_s": 1572.5273533602629,
+ "ram_pico_treino_mb": 3877.48828125,
+ "treino_segundos": 2880.1088569164276,
+ "nucleo_inteiro_estatico_ok": true,
+ "nucleo_inteiro_logits_diferentes": 0,
+ "nucleo_inteiro_logits_comparados": 262144,
+ "codebooks": {
+  "key": {
+   "entropia_estatica_bits_min": 5.878639686297855,
+   "entropia_estatica_bits_media": 5.937433075645821,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 5.694882461201915,
+   "entropia_dinamica_bits_media": 5.810508065674253,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.5741195678710938
+  },
+  "val": {
+   "entropia_estatica_bits_min": 5.904650706381449,
+   "entropia_estatica_bits_media": 5.961201837491965,
+   "utilizacao_estatica_min": 1.0,
+   "entropia_dinamica_bits_min": 4.839519055671693,
+   "entropia_dinamica_bits_media": 5.592835983074515,
+   "utilizacao_dinamica_min": 1.0,
+   "utilizacao_dinamica_media": 1.0,
+   "palavras_distintas_frac_min": 1.0,
+   "trits_nao_nulos_media": 0.5770187377929688
+  },
+  "in": {
+   "entropia_estatica_bits_min": 5.405318118721134,
+   "entropia_estatica_bits_media": 5.573551684689356,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "out": {
+   "entropia_estatica_bits_min": 0.8531948156407421,
+   "entropia_estatica_bits_media": 1.327989076752318,
+   "palavras_distintas_frac_min": 1.0
+  },
+  "roteador": {
+   "especialistas_usados_frac": [
+    0.9914705882352941,
+    0.9829411764705882,
+    0.9982352941176471,
+    0.9952941176470588
+   ],
+   "entropia_uso_bits": [
+    9.980178282368716,
+    9.31978534466693,
+    10.221217081318159,
+    10.005293804063758
+   ],
+   "entropia_maxima_bits": 11.731319031025064,
+   "linhas_que_dispararam_frac": [
+    0.5782261029411765,
+    0.6424126838235295,
+    0.8446783088235295,
+    0.7833547794117647
+   ]
+  }
+ }
+}
